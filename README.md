@@ -49,6 +49,7 @@ The most complete doc is available here: https://capgo.app/docs/plugins/ssl-pinn
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\* (beta)         | Prerelease |
 | v8.\*.\*       | v8.\*.\*                | ✅          |
 
 ## Install
