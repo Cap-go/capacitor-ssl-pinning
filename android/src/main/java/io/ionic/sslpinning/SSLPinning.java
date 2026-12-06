@@ -18,6 +18,7 @@ public class SSLPinning extends Plugin {
     private static final Object LOCK = new Object();
     private static SSLSocketFactory cachedSocketFactory;
     private static String[] cachedCertPaths = new String[0];
+    private final String pluginVersion = "9.0.0";
 
     @PluginMethod
     public void getConfiguration(final PluginCall call) {
@@ -34,7 +35,7 @@ public class SSLPinning extends Plugin {
     @PluginMethod
     public void getPluginVersion(final PluginCall call) {
         final JSObject result = new JSObject();
-        result.put("version", "android");
+        result.put("version", pluginVersion);
         call.resolve(result);
     }
 

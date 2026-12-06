@@ -3,6 +3,7 @@ import Foundation
 
 @objc(SSLPinningPlugin)
 public class SSLPinningPlugin: CAPPlugin, CAPBridgedPlugin {
+    private let pluginVersion: String = "9.0.0"
     public let identifier = "SSLPinningPlugin"
     public let jsName = "SSLPinning"
     public let pluginMethods: [CAPPluginMethod] = [
@@ -17,7 +18,7 @@ public class SSLPinningPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @objc func getPluginVersion(_ call: CAPPluginCall) {
         call.resolve([
-            "version": Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "ios"
+            "version": self.pluginVersion
         ])
     }
 
