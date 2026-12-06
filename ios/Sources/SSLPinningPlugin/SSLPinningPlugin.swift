@@ -3,7 +3,7 @@ import Foundation
 
 @objc(SSLPinningPlugin)
 public class SSLPinningPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "SSLPinningPlugin"
     public let jsName = "SSLPinning"
     public let pluginMethods: [CAPPluginMethod] = [

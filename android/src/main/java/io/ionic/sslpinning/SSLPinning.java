@@ -18,7 +18,7 @@ public class SSLPinning extends Plugin {
     private static final Object LOCK = new Object();
     private static SSLSocketFactory cachedSocketFactory;
     private static String[] cachedCertPaths = new String[0];
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
 
     @PluginMethod
     public void getConfiguration(final PluginCall call) {
